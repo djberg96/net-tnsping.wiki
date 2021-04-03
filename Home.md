@@ -3,9 +3,9 @@ The net-tnsping library emulates the Oracle tnsping utility. It pings both the l
 
 ## Prerequisites
 
-   * dbi
-   * net-ping
-   * Any of the Oracle database drivers (oracle, oci8, ruby9i, etc)
+* dbi
+* net-ping
+* Any of the Oracle database drivers (oracle, oci8, ruby9i, etc)
    
 ## Installation
 
@@ -13,7 +13,7 @@ The net-tnsping library emulates the Oracle tnsping utility. It pings both the l
 
 ## Synopsis
 
-```
+```ruby
 require "net/tnsping"
 include Net
 
